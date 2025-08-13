@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dynamic Image Display</title>
+    <style>
+        /* Optional: Basic styling for the images */
+        img {
+            margin: 10px;
+            border: 2px solid #d81414;
+            border-radius: 5px;
+        }
+        #imageContainer{
+            text-align:center;
+        }
+        footer {
+            text-align:center;
+            margin-top:20px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Displaying 10 Images with Dynamic URLs</h1>
+
+    <div id="imageContainer"></div>
+
+    <script>
+        
+        const imageContainer = document.getElementById('imageContainer');
+        const baseUrl = 'https://via.assets.so/movie.png';
+
+        
+        for (let i = 5; i < 15; i++) {
+        
+            const img = document.createElement('img'); [1]
+
+            
+            const imageUrl =`${baseUrl}?id=${i}&q=95&w=360&h=360&fit=fill`;
+
+            
+            img.src = imageUrl; [4]
+
+            
+            img.alt =`Movie Poster with ID ${i}`;
+
+        
+            imageContainer.appendChild(img); [1]
+        }
+    </script>
+    <footer>
+        <address>
+            Name:sawan bp<br>
+            Contact:<a href="mailto:your.email@example.com">9036758773</a>
+            Email:<a href ="mailto:your.email@example.com">sawan12@gmail.com</a>
+        </address>
+            <p>&copy;2025 your company.all right reserved</p>
+            
+            
+            
+    
+        
+    </footer>
+
+</body>
+</html>
